@@ -1,322 +1,149 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Profile</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nathapoom Prasompuet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <a class="skip-link" href="#about">ข้ามไปยังเนื้อหา</a>
-    <header>
-        <div class="container">
-            <nav aria-label="เมนูหลัก">
-                <div class="logo">Profile</div>
-                
-                <div class="logo-desktop">
-                </div>
-                <ul class="nav-links">
-                    <li><a href="#about">เกี่ยวกับฉัน</a></li>
-                    <li><a href="#skills">ทักษะ</a></li>
-                    <li><a href="#experience">ผลงานที่ผ่านมา</a></li>
-                    <li><a href="#education">การศึกษา</a></li>
-                    <li><a href="#contact">ติดต่อ</a></li>
-                </ul>
-                <div class="hamburger">
-                    <div class="line"></div>
-                    <div class="line"></div>
-                    <div class="line"></div>
-                </div>
-            </nav>
-        </div>
-    </header>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#" aria-label="Nathapoom Prasompuet homepage">NATHAPOOM.DEV</a>
+    </div>
+  </header>
 
-    <main>
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>สวัสดี, ณัฐภูมิ <span class="highlight">ยินดีต้อนรับ</span></h1>
-                    <p>นักพัฒนาเว็บไซต์ / นักออกแบบ / ช่างภาพ</p>
-                    <div class="btn-group">
-                        <a href="#contact" class="btn primary-btn">ติดต่อฉัน</a>
-                        <a href="#about" class="btn secondary-btn">เรียนรู้เพิ่มเติม</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="image-wrapper">
-                        <img src="photo/449135411_1204720534003932_8936917028880294420_n.jpg" alt="โปรไฟล์ ณัฐภูมิ">
-                    </div>
-                </div>
-            </div>
-        </div>
+  <main class="container">
+    <section class="hero" aria-labelledby="profile-name">
+      <div class="hero-content">
+        <p class="role-badge">DATA ANALYST</p>
+        <h1 id="profile-name">Nathapoom Prasompuet</h1>
+        <p class="profile-summary">
+          Computer Science undergraduate skilled in transforming raw data into actionable insights using Python and SQL.
+          Combines strong analytical and business problem-solving abilities—honed through startup competitions—with
+          high discipline, resilience, and practical resource management built from assisting with family rice and
+          rubber farming operations.
+        </p>
+
+        <address class="contact-list" aria-label="Contact information">
+          <a href="tel:+66981784035"><span aria-hidden="true">☎</span> 098-178-4035</a>
+          <a href="mailto:nathapoom.not@gmail.com"><span aria-hidden="true">✉</span> nathapoom.not@gmail.com</a>
+          <span><span aria-hidden="true">⌖</span> Udon Thani, Thailand</span>
+          <a href="https://github.com/Nathapoom1" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">⌘</span> github.com/Nathapoom1
+          </a>
+        </address>
+      </div>
+
+      <figure class="avatar-box">
+        <img
+          src="Photo/IMG_1704.jpg"
+          alt="Nathapum Prasompuet"
+          onerror="this.parentElement.innerHTML='<span class=&quot;avatar-fallback&quot;>Profile photo</span>';"
+        />
+      </figure>
     </section>
 
-    <section id="about" class="about section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>เกี่ยวกับฉัน</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="photo/582212966_2269013213579078_698693672838430774_n.jpg" alt="เกี่ยวกับฉัน">
-                </div>
-                <div class="about-text">
-                    <h3>มารู้จักฉันให้มากขึ้น</h3>
-                    <p>สวัสดีครับ!ผมชื่อ ณัฐภูมิ ประสมพืช </p>
-                    <p>ตอนนี้ฉันเรียน คณะ วิทยาศาสตร์ สาขาวิชา วิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏอุดรธานี เป็นนักศึกษาปีที่ 2</p>
-                    <p>ตอนนี้ ฉันมีความสนใจในด้วนการพัฒนา web app</p>
-                    
-                    <div class="personal-info">
-                        <div class="info-item">
-                            <span class="info-title">ชื่อ:</span>
-                            <span class="info-detail">ณัฐภูมิ ประสมพืช</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">ชื่อ ภาษาอังกฤษ:</span>
-                            <span class="info-detail">Nathapoom Prasompuet</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">อีเมล:</span>
-                            <span class="info-detail">noysummer10@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">อาชีพ:</span>
-                            <span class="info-detail">programmer</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">ที่อยู่:</span>
-                            <span class="info-detail">29หมู่2 บ้านโนนยาง ตำบลนาดี อำเภอเฝ้าไร่ จังหวัดหนองคาย 43120</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-title">GitHub:</span>
-                            <span class="info-detail"><a href="https://github.com/Nathapoom1" target="_blank">github Nathapoom1</a></span>
-                        </div>
-                    </div>
-                    <div class="btn-group">
-                        <a href="#" class="btn secondary-btn">ดาวน์โหลด CV</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="content-section" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <h2 id="skills-title"><span class="section-number"></span> Skills &amp; Tools</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="info-card">
+          <h3>Core Skills</h3>
+          <ul class="tag-list">
+            <li>MySQL</li>
+            <li>Database Design</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>C</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3> Tools</h3>
+          <ul class="tag-list">
+            <li>Excel</li>
+            <li>Google Sheets</li>
+            <li>Git &amp; GitHub</li>
+            <li>Google Colab</li>
+            <li>VS Code</li>
+            <li>Codex</li>
+            <li>Gemini</li>
+          </ul>
+        </article>
+
+        <article class="info-card">
+          <h3>Languages</h3>
+          <ul class="language-list">
+            <li><strong>Thai</strong><span>(Native)</span></li>
+            <li><strong>English</strong><span>(Basic)</span></li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <section id="skills" class="skills section-padding gray-bg">
-        <div class="container">
-            <div class="section-header">
-                <h2>ทักษะของฉัน</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="skills-frame">
-            <div class="skills-content">
-                <div class="skill-category">
-                    <h3>Programming</h3>
-                    <ul class="skill-list simple">
-                        <li><i class="fab fa-html5"></i><span>HTML</span></li>
-                        <li><i class="fab fa-css3-alt"></i><span>CSS</span></li>
-                        <li><i class="fab fa-php"></i><span>PHP</span></li>
-                    </ul>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Data</h3>
-                    <ul class="skill-list simple">
-                        <li><i class="fas fa-database"></i><span>SQL (พื้นฐานการจัดการข้อมูล)</span></li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Tools</h3>
-                    <ul class="skill-list simple">
-                        <li><i class="fab fa-git-alt"></i><span>Git</span></li>
-                        <li><i class="fas fa-code"></i><span>Visual Studio Code</span></li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Soft Skills</h3>
-                    <ul class="skill-list simple">
-                        <li><i class="fas fa-comments"></i><span>การสื่อสาร</span></li>
-                        <li><i class="fas fa-users"></i><span>การทำงานเป็นทีม</span></li>
-                        <li><i class="fas fa-lightbulb"></i><span>การแก้ปัญหา</span></li>
-                    </ul>
-                </div>
-            </div>
-            </div>
-        </div>
+    <section class="content-section" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title"><span class="section-number"></span> Experience &amp; Activities</h2>
+      </div>
+
+      <div class="experience-list">
+        <article class="experience-card">
+          <div class="experience-heading">
+            <h3>OTOP Field Survey Representative</h3>
+          </div>
+          <p>Collected local product data and proposed online sales channels for e-commerce.</p>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <h3>2nd Runner-Up — UDRU Startup Competition</h3>
+          </div>
+          <p>Analyzed business problems, built a business model, and pitched market findings with the team.</p>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <h3>Family Rice &amp; Rubber Farming</h3>
+          </div>
+          <p>Assisted with seasonal planning and resource management; built strong discipline and resilience.</p>
+        </article>
+      </div>
     </section>
 
-    
+    <section class="content-section" aria-labelledby="education-title">
+      <div class="section-heading">
+        <h2 id="education-title"><span class="section-number"></span> Academic background</h2>
+      </div>
 
-    <section id="experience" class="experience section-padding">
-        <div class="container">
-            <div class="section-header">
-                <h2>ผลงานที่ผ่านมา</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="projects-grid">
-                    <div class="project-card">
-                        <div class="project-media">
-                            <img class="project-thumb" src="photo/Web.png" alt="ทำเว็บไซต์แนะนำจังหวัดหนองคาย" loading="lazy" decoding="async" width="640" height="360">
-                        </div>
-                        <h3>ทำเว็บไซต์แนะนำจังหวัดหนองคาย</h3>
-                    <ul class="project-tags">
-                        <li class="tag">HTML</li>
-                        <li class="tag">CSS</li>
-                        <li class="tag">PHP</li>
-                        <li class="tag">JavaScript</li>
-                    </ul>
-                        <p>เว็บไซต์แสดงข้อมูลท่องเที่ยวในจังหวัดหนองคาย พร้อมฟีเจอร์ค้นหาสถานที่และแสดงแผนที่.</p>
-                        <a href="https://hosting.udru.ac.th/~cs67040249102/project/Homepage/index.php" class="project-link" target="_blank">ดูตัวอย่าง</a>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-media">
-                            <img class="project-thumb" src="photo/StartupV2.jpg" alt="การแข่งขัน Startup Thailand League" loading="lazy" decoding="async" width="640" height="360">
-                        </div>
-                        <h3>การแข่งขัน Startup Thailand League</h3>
-                    <ul class="project-tags">
-                        <li class="tag">Pitching</li>
-                        <li class="tag">Teamwork</li>
-                        <li class="tag">Problem Solving</li>
-                    </ul>
-                        <p>เข้าร่วมการแข่งขัน Startup Thailand League ในรอบ Regional Pitching   ณ อุทยานวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น </p>
-                    <a href="#" class="project-link" target="_blank" aria-label="ดูรายละเอียดโครงการ Startup">รายละเอียด</a>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-media">
-                            <img class="project-thumb" src="photo/Certificate.jpg" alt="ผ่านการอบรม E-Learning" loading="lazy" decoding="async" width="640" height="360">
-                        </div>
-                        <h3>ผ่านการอบรม E-Learning</h3>
-                    <ul class="project-tags">
-                        <li class="tag">E-Learning</li>
-                        <li class="tag">Self-Learning</li>
-                    </ul>
-                        <p>เข้าร่วมการอบรม E-Learning เพื่อพัฒนาทักษะการเรียนรู้ในรูปแบบออนไลน์</p>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-media">
-                            <img class="project-thumb" src="photo/dashboard-thumb.jpg" alt="Dashboard Mockup" loading="lazy" decoding="async" width="640" height="360">
-                        </div>
-                        <h3>Dashboard Mockup</h3>
-                    <ul class="project-tags">
-                        <li class="tag">HTML</li>
-                        <li class="tag">CSS</li>
-                        <li class="tag">Chart.js (Plan)</li>
-                    </ul>
-                        <p>ออกแบบโครงร่างแดชบอร์ดสำหรับแสดงสถิติ มีการจัดวาง Widget, การ์ดข้อมูล และพื้นที่กราฟ.</p>
-                        <a href="#" class="project-link" target="_blank">Prototype</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    
-        <section id="education" class="education section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2>ประวัติการศึกษา</h2>
-                    <div class="underline"></div>
-                </div>
-                <ul class="education-list">
-                    <li class="edu-item">
-                        <div class="edu-badge">ปริญญาตรี</div>
-                        <h3>วิทยาศาสตร์บัณฑิต (วิทยาการคอมพิวเตอร์)</h3>
-                        <p class="edu-school">มหาวิทยาลัยราชภัฏอุดรธานี</p>
-                        <p class="edu-time">2567 - ปัจจุบัน</p>
-                        <p class="edu-desc">เรียนด้านการพัฒนาเว็บ แอปพลิเคชัน พื้นฐานฐานข้อมูล และการคิดเชิงตรรกะ</p>
-                    </li>
-                    <li class="edu-item">
-                        <div class="edu-badge">มัธยมศึกษา</div>
-                        <h3>สายวิทย์-คณิต</h3>
-                        <p class="edu-school">โรงเรียน (กรอกชื่อโรงเรียน)</p>
-                        <p class="edu-time">2564 - 2567</p>
-                        <p class="edu-desc">พัฒนาทักษะพื้นฐานคณิตศาสตร์ วิทยาศาสตร์ และการใช้คอมพิวเตอร์เบื้องต้น</p>
-                    </li>
-                </ul>
-            </div>
-        </section>
+      <div class="education-grid">
+        <article class="info-card education-card">
+          <p class="education-period">2024 – Present</p>
+          <h3>Udon Thani Rajabhat University (UDRU)</h3>
+          <p>Undergraduate level (currently in 3rd year)</p>
+          <p>Department of Computer Science, Faculty of Science</p>
+          <p class="gpa">GPA: 2.57</p>
+        </article>
 
-    <section id="contact" class="contact section-padding gray-bg">
-        <div class="container">
-            <div class="section-header">
-                <h2>ติดต่อฉัน</h2>
-                <div class="underline"></div>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h3>ที่อยู่</h3>
-                            <p>กรุงเทพฯ, ประเทศไทย</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h3>อีเมล</h3>
-                            <p>noysummer10@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h3>โทรศัพท์</h3>
-                            <p>+66 98 178 4035</p>
-                        </div>
-                    </div>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://github.com/Nathapoom1" target="_blank"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form>
-                        <div class="form-group">
-                            <input type="text" placeholder="ชื่อ" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="อีเมล" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" placeholder="หัวข้อ">
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="ข้อความ" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn primary-btn">ส่งข้อความ</button>
-                    </form>
-                </div>
-            </div>
-        </div>
+        <article class="info-card education-card">
+          <p class="education-period">2021 – 2023</p>
+          <h3>Chumphon Phon Phisai School</h3>
+          <p>Humanities/Arts stream (European languages – French)</p>
+          <p class="gpa">GPA: 2.84</p>
+        </article>
+      </div>
     </section>
+  </main>
 
-    </main>
-    <footer>
-        <div class="container">
-            <p>&copy; 2023 ออกแบบโดย <span class="highlight">ชื่อของคุณ</span>. สงวนลิขสิทธิ์</p>
-        </div>
-    </footer>
-
-    <script>
-        // Simple mobile navigation
-        document.querySelector('.hamburger').addEventListener('click', function() {
-            document.querySelector('.nav-links').classList.toggle('active');
-            this.classList.toggle('active');
-        });
-        
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Nathapoom Prasompuet . Udon Thani, Thailand</p>
+    </div>
+  </footer>
 </body>
 </html>
